@@ -1,0 +1,36 @@
+/* ═══════════════════════════════════════════════════════════
+   animations.css  —  Blush Pink Dashboard  |  Sanjana M D
+   ═══════════════════════════════════════════════════════════ */
+
+/* Rotating gradient ring */
+@keyframes ringSpIn {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* Hero photo gentle float */
+@keyframes imgFloat {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Background orbs drift */
+@keyframes orbFloat {
+  0%   { transform: translateY(0px) scale(1); }
+  50%  { transform: translateY(-18px) scale(1.04); }
+  100% { transform: translateY(0px) scale(1); }
+}
+
+/* Status / badge dot pulse */
+@keyframes dotPulse {
+  0%   { box-shadow: 0 0 3px 1px rgba(107,207,160,0.4); }
+  50%  { box-shadow: 0 0 9px 3px rgba(107,207,160,0.85); }
+  100% { box-shadow: 0 0 3px 1px rgba(107,207,160,0.4); }
+}
+
+/* Simple fade-in */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
